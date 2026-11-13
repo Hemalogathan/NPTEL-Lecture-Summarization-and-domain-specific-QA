@@ -1,0 +1,18 @@
+# Core runtime
+torch
+transformers==4.57.6
+sentence-transformers
+keybert
+sentencepiece
+nltk
+pandas
+numpy
+datasets
+peft
+accelerate
+evaluate
+rouge_score
+bert_score
+summac
+openpyxl
+tqdm
